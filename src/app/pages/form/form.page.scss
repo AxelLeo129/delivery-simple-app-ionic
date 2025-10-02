@@ -1,0 +1,21 @@
+span {
+    color: var(--ion-color-base) !important;
+}
+
+ion-input {
+    padding: 0 10px !important;
+}
+
+.display-buttons {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.big-with-button {
+    width: 200px;
+}
+
+ion-label{
+    font-family: 'GilroyBlack';
+}

@@ -1,0 +1,103 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+// @import '@ionic/angular/css/palettes/dark.system.css';
+
+@font-face {
+    font-family: 'GilroyHeavy';
+    src: url('./assets/fonts/Gilroy-Heavy.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'GilroyBlack';
+    src: url('./assets/fonts/Gilroy-Black.ttf') format('truetype');
+
+    font-style: normal;
+}
+
+@font-face {
+    font-family: '';
+    src: url('./assets/fonts/Gilroy-ExtraBold.ttf') format('truetype');
+
+}
+
+h1,
+ion-title {
+    font-family: 'GilroyHeavy', sans-serif;
+    font-size: 25px;
+    align-content: center;
+    color: var(--ion-color-tertiary);
+}
+
+/* SUBTÍTULOS */
+h2 {
+    font-family: 'GilroyBlack', sans-serif;
+    font-size: 24px;
+    color: var(--ion-color-primary);
+}
+
+h3 {
+    font-family: 'GilroyBlack', sans-serif;
+    font-size: 15px;
+}
+
+ion-button {
+    font-family: 'GilroyBlack', sans-serif;
+}
+
+/* PÁRRAFOS Y TEXTO GENERAL */
+p,
+ion-text {
+    font-family: 'GilroyExtraBold', sans-serif;
+}
+
+ion-label {
+    font-family: "Gilroy-Medium";
+    font-size: 17px;
+}
+
+ion-input, ion-textarea, ion-select {
+    border: 1px solid var(--ion-color-tertiary);
+    border-radius: 7px;
+    padding: 0 10px !important;
+    font-family: -apple-system, "system-ui", Segoe UI, Roboto, Oxygen-Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif !important;
+    background-color: #f7f8f9;
+}
+
+ion-input.invalid, ion-textarea.invalid, ion-select.invalid {
+    --highlight-color-focused: var(--ion-color-danger);
+    --border-color: var(--ion-color-danger);
+    border: 1px solid var(--ion-color-danger);
+}
+
+.error-message {
+    color: var(--ion-color-danger);
+    font-size: 0.8em;
+    margin: 2px 0 12px 4px;
+}
